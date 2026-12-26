@@ -1,0 +1,16 @@
+{
+  "win32": {
+    "version": "0.71.0",
+    "taille": 157764905,
+    "sha256": "cbd2b264931a4504949da2cfafc96dc48a753d1568cb96fa023ac7a5863747e9",
+    "systeme": "win32",
+    "signature": "CUE5ysjjaPtWSO4+GOMxF/tQBqxoQjcHym105DsQp7IsH4AaPqk9aflYjZ1+4oIjjTICcejEHzOhsZpomEIZAQ=="
+  },
+  "linux": {
+    "version": "0.71.0",
+    "taille": 176850372,
+    "sha256": "b2535c430c2aec55cfd6b106a4911a1ef39bf55c49b19edc681fabf94fdc3dbb",
+    "systeme": "linux",
+    "signature": "dGBQnP5wEnaJ5FLjZzrYaLrK9osr28OL1XKrIVCNYud+bf0vNJUVqAzlZthYwmGeI+o4JpYjF+UHHRTtXMlUAA=="
+  }
+}
