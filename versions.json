@@ -1,16 +1,16 @@
 {
   "win32": {
-    "version": "0.73.0",
-    "taille": 157794225,
-    "sha256": "c5c3619b8a4dd7e23a79bdb7b5a428a8cff5cecb815425a4a8b188791b13df89",
+    "version": "0.73.1",
+    "taille": 157789504,
+    "sha256": "704e57e7ce40e817b580704161215f81676e99596a38a2e9a7ac68124d623c2b",
     "systeme": "win32",
-    "signature": "efLyyUrqFOI4/4Se+IznVDSYe9gysaRvxckITsgbsXEkSUdPd3X9elH6uqt9KTjX6actvsjxn61HeQ6RHMjHCw=="
+    "signature": "sHoN4VdrJvRtyzamcfsXWgjPEDr+tDGDYZkysOzMAE7sO4nZL2pEvPYwLFZy9nRRWjLKT4V57b4rSsxpKXHKCw=="
   },
   "linux": {
-    "version": "0.73.0",
-    "taille": 176874990,
-    "sha256": "81c0539b84f47bbda2e21c3df8fd0d5d4e20a6fcdb742ed33d63a12bf9f1df31",
+    "version": "0.73.1",
+    "taille": 176874986,
+    "sha256": "64ca11901600e567bd8d76c2734dbf41175d660a87edeaee44d38a94a77760bb",
     "systeme": "linux",
-    "signature": "J4CLktZh2FUKlF2/xpAOpayU/cbj1xib1h6EzeuQHlpKytV/w0sYjUu/k2zfDwqHe3f/ql9Nf48pXpOFQBbmAg=="
+    "signature": "mHMLVh0VnvF4f8tpgIAngFnlVQUDVsxO4Em572RStRZSRgfO8SULWXppyDcXBdtHgiuj5L1WKbNYzDt4Yeh3BA=="
   }
 }
